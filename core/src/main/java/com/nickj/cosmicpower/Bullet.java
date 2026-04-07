@@ -38,4 +38,24 @@ public class Bullet {
     public boolean isActive() {
         return active;
     }
+
+    public float getX() {
+        return x;
+    }
+
+    public float getY() {
+        return y;
+    }
+
+    public float getWidth() {
+        return width;
+    }
+
+    public float getHeight() {
+        return height;
+    }
+
+    public void deactivate() {
+        active = false;
+    }
 }
